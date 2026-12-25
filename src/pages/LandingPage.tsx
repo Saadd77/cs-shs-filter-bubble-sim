@@ -20,7 +20,7 @@ export default function LandingPage() {
 
         <div className="bg-gray-800/50 backdrop-blur-sm border border-purple-500/30 rounded-2xl p-8 mb-8">
           <p className="text-gray-300 text-lg leading-relaxed">
-            You can experience the feed as a normal user, or step behind the scenes into President Trump's control room
+            You can experience the feed as a normal user, or step behind the scenes into the platform owner's control room
             and change what the algorithm does to people over time. Watch as daily directives reshape
             personalities, beliefs, and behaviors through carefully curated content.
           </p>
@@ -42,7 +42,7 @@ export default function LandingPage() {
           >
             <Shield className="w-12 h-12 mx-auto mb-4" />
             <h3 className="text-2xl font-bold mb-2">Enter Control Room</h3>
-            <p className="text-cyan-100">President Trump's Algorithm Panel</p>
+            <p className="text-cyan-100">Platform owner's panel</p>
           </button>
         </div>
 
