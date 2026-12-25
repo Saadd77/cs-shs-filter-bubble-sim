@@ -22,7 +22,7 @@ export default function AdminPanel() {
               👔
             </div>
             <h1 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">
-              President Trump's Algorithm Control Room
+              Platform Owner's Control Room
             </h1>
           </div>
           <button
